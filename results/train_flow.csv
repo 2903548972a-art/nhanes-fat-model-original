@@ -1,0 +1,9 @@
+cohort,step,n
+train,raw,9971
+train,age_40_59,1865
+train,not_known_pregnant,1861
+train,valid_anthropometry,1707
+train,complete_valid_DXA,1301
+train,complete_outcome_labs,562
+train,positive_fasting_weight,562
+train,fasting_8_24h,562

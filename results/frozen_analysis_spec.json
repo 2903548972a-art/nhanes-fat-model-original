@@ -1,0 +1,35 @@
+{
+  "train": "2015-2016",
+  "test": "2017-2018",
+  "seed": 20260913,
+  "age": [
+    40,
+    59
+  ],
+  "target": "At least 2 of elevated BP, elevated glucose, elevated triglycerides, low HDL; archive operational definition",
+  "branches": [
+    "F0",
+    "F1a",
+    "F1b",
+    "F1c",
+    "F1d",
+    "F2_distribution",
+    "F3_log",
+    "F3_rcs",
+    "F_sex_interaction",
+    "F_bmi_interaction"
+  ],
+  "learners": [
+    "LR",
+    "EN",
+    "XGB"
+  ],
+  "outer_folds": 5,
+  "inner_folds": 4,
+  "selection": "highest pooled nested OOF ROC-AUC; primary incremental inference within LR",
+  "bootstrap": 2000,
+  "test_usage": "Only after all OOF analyses and final training fits; no test-based selection/recalibration",
+  "F4": "F0 is the non-DXA simplified model; body fat percent and VAT require DXA here",
+  "scope": "New exploratory fat-only cohort. No grip/lean mass requirements. Unweighted prediction; not national prevalence inference",
+  "not_executed": "Literature-derived VAT threshold (not frozen in supplied archive); secondary MetS (waist part of target); ethnicity interactions"
+}

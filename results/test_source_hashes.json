@@ -1,0 +1,46 @@
+{
+  "DEMO": {
+    "file": "DEMO_J.XPT",
+    "sha256": "c0b46e0345ea19404928656277c8b0d10b0cca348a9b2fe4fc3c67e8b7ee73ec"
+  },
+  "BMX": {
+    "file": "BMX_J.XPT",
+    "sha256": "8d675e42d8826ac98714b2c3dd4c5138a5e353fb4424f7eff5e6db4a01ce838a"
+  },
+  "BPX": {
+    "file": "BPX_J.XPT",
+    "sha256": "f98f1d9a4c18173e715c749b4294f6f1525140d5ad5751316bb17cc038fb3423"
+  },
+  "DXX": {
+    "file": "DXX_J.XPT",
+    "sha256": "de16420ff3f978f72dbcc6a83c64de041440f29ad1f516f5e1cc5476af994ff1"
+  },
+  "DXXAG": {
+    "file": "DXXAG_J.XPT",
+    "sha256": "82edc88f83786cf6fdb19b52e00bbfef9e4cac3eef7d5320812c8658327c39a8"
+  },
+  "GLU": {
+    "file": "GLU_J.XPT",
+    "sha256": "5b38897d0d7bfbc69dd9ca74ffdaf2f6a9bed5a91d4a7bf46e07f1332cc3379e"
+  },
+  "TRIGLY": {
+    "file": "TRIGLY_J.XPT",
+    "sha256": "3995696f9686ad84aeb008c655639387adb45df5b6bee953acde6f474fe06ffc"
+  },
+  "HDL": {
+    "file": "HDL_J.XPT",
+    "sha256": "9f4eb41b89f0c9f3d6262f873e671eeb2f2eb40581a8426b2a3c8fd4fc19439e"
+  },
+  "DIQ": {
+    "file": "DIQ_J.XPT",
+    "sha256": "1ecbf5360dfc331d1efbf32198553dc30e9a1f4cff0a907ed30ca72bac797f89"
+  },
+  "BPQ": {
+    "file": "BPQ_J.XPT",
+    "sha256": "63cfe1c331a1e7d3534328ac86312a21ffee3e01aa189bc1f74d06855239e5aa"
+  },
+  "FASTQX": {
+    "file": "FASTQX_J.XPT",
+    "sha256": "f28e3f41ab423e712c7a70c1952a1a257096b153765840f4f10929c0721e44c1"
+  }
+}

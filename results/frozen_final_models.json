@@ -1,0 +1,322 @@
+[
+  {
+    "model": "F0__LR",
+    "best_params": {
+      "model__C": 10
+    },
+    "inner_auc": 0.7254976939399822,
+    "model_sha256": "d165705ada93beb69a3b41dd1476a3a4812127025a045a5c6d39ba7066bff2e5"
+  },
+  {
+    "model": "F0__EN",
+    "best_params": {
+      "model__C": 1,
+      "model__l1_ratio": 0.5
+    },
+    "inner_auc": 0.7267854393563113,
+    "model_sha256": "af45a7c76bcd44ed4d4a5ec14606aea8213d75c037468bd254a790b10b248224"
+  },
+  {
+    "model": "F0__XGB",
+    "best_params": {
+      "model__subsample": 1.0,
+      "model__reg_lambda": 5,
+      "model__reg_alpha": 0.1,
+      "model__n_estimators": 100,
+      "model__min_child_weight": 3,
+      "model__max_depth": 2,
+      "model__learning_rate": 0.03,
+      "model__colsample_bytree": 1.0
+    },
+    "inner_auc": 0.6835133443560102,
+    "model_sha256": "1061c73b3b8fe6eb199d4db9ea54f31e56fcad4495672999ef9685a656add535"
+  },
+  {
+    "model": "F1a__LR",
+    "best_params": {
+      "model__C": 0.1
+    },
+    "inner_auc": 0.7246726666622041,
+    "model_sha256": "e4208c404ebf8c74ef131bf68608bd013a29cde488cadc17b6734fc78df632c4"
+  },
+  {
+    "model": "F1a__EN",
+    "best_params": {
+      "model__C": 1,
+      "model__l1_ratio": 0.9
+    },
+    "inner_auc": 0.7254784488817785,
+    "model_sha256": "5ab2a19d6052575198bf8ff0ea79e9403ae664aee756da6b280f5c1739d397a2"
+  },
+  {
+    "model": "F1a__XGB",
+    "best_params": {
+      "model__subsample": 0.75,
+      "model__reg_lambda": 1,
+      "model__reg_alpha": 0.1,
+      "model__n_estimators": 100,
+      "model__min_child_weight": 10,
+      "model__max_depth": 2,
+      "model__learning_rate": 0.08,
+      "model__colsample_bytree": 0.75
+    },
+    "inner_auc": 0.6924857251872627,
+    "model_sha256": "401efe4ce7899ac4c9f2bad82d14d87a46fc08b4c9f2578eeaa4b4432c7fa9da"
+  },
+  {
+    "model": "F1b__LR",
+    "best_params": {
+      "model__C": 0.1
+    },
+    "inner_auc": 0.759624202585197,
+    "model_sha256": "5f1f92ef191d8f1290558397be271e5dadef7eb6e93324cc77310563babfaea7"
+  },
+  {
+    "model": "F1b__EN",
+    "best_params": {
+      "model__C": 0.1,
+      "model__l1_ratio": 0.5
+    },
+    "inner_auc": 0.7603153511972098,
+    "model_sha256": "9a63090f856c642dfc1dc31c273c8d0ed23a0a381aa714f4537dceb16513a42e"
+  },
+  {
+    "model": "F1b__XGB",
+    "best_params": {
+      "model__subsample": 1.0,
+      "model__reg_lambda": 5,
+      "model__reg_alpha": 0.1,
+      "model__n_estimators": 100,
+      "model__min_child_weight": 3,
+      "model__max_depth": 2,
+      "model__learning_rate": 0.03,
+      "model__colsample_bytree": 1.0
+    },
+    "inner_auc": 0.7402189083533594,
+    "model_sha256": "260b05b26dcf8e7fb01ff086b890603875697d027ab51802f3b4b81ef6eb7322"
+  },
+  {
+    "model": "F1c__LR",
+    "best_params": {
+      "model__C": 1
+    },
+    "inner_auc": 0.7698399815247441,
+    "model_sha256": "f1d9f8817e4875175db475565bc25531a1fd6b65e1e40926efb81cd2de724a78"
+  },
+  {
+    "model": "F1c__EN",
+    "best_params": {
+      "model__C": 1,
+      "model__l1_ratio": 0.9
+    },
+    "inner_auc": 0.7705068646285873,
+    "model_sha256": "bc3e831f7fa1c3e0c0ccc81a4182d04f7063c7d9551cb529501e501c522fadae"
+  },
+  {
+    "model": "F1c__XGB",
+    "best_params": {
+      "model__subsample": 0.75,
+      "model__reg_lambda": 5,
+      "model__reg_alpha": 0.1,
+      "model__n_estimators": 100,
+      "model__min_child_weight": 3,
+      "model__max_depth": 3,
+      "model__learning_rate": 0.03,
+      "model__colsample_bytree": 0.75
+    },
+    "inner_auc": 0.7489674607902858,
+    "model_sha256": "dacbe545cca8ee877a9e707e27524b6f67c20d5817f7837627c39968f7a0713f"
+  },
+  {
+    "model": "F1d__LR",
+    "best_params": {
+      "model__C": 0.1
+    },
+    "inner_auc": 0.7257395122800205,
+    "model_sha256": "7318e89396a5781f140d287750830fd830bf57a958c2a2ac2734c9c8d5684cd5"
+  },
+  {
+    "model": "F1d__EN",
+    "best_params": {
+      "model__C": 0.1,
+      "model__l1_ratio": 0.1
+    },
+    "inner_auc": 0.7260482699529416,
+    "model_sha256": "05c4872c6064fa7ac65efa6497b04479b1353bc782a05c9a03e508ac3ce5b8ed"
+  },
+  {
+    "model": "F1d__XGB",
+    "best_params": {
+      "model__subsample": 1.0,
+      "model__reg_lambda": 5,
+      "model__reg_alpha": 0.1,
+      "model__n_estimators": 100,
+      "model__min_child_weight": 3,
+      "model__max_depth": 2,
+      "model__learning_rate": 0.03,
+      "model__colsample_bytree": 1.0
+    },
+    "inner_auc": 0.6829857787387291,
+    "model_sha256": "3f123a0f6d748fae4d4df9a3da1d2d02a78cda8be5861a8e4b64ef3d6b321378"
+  },
+  {
+    "model": "F2_distribution__LR",
+    "best_params": {
+      "model__C": 0.01
+    },
+    "inner_auc": 0.7647676535755644,
+    "model_sha256": "273919e04d77e54b4ba8de3fd4d3b6a2fb9f15a82d4bbdc77e0caf4b04ae1b5d"
+  },
+  {
+    "model": "F2_distribution__EN",
+    "best_params": {
+      "model__C": 0.01,
+      "model__l1_ratio": 0.1
+    },
+    "inner_auc": 0.763470704000964,
+    "model_sha256": "3989d2a8596a0b198544a8562b1c77eac6e59d65a6b421ae555508c71be2ffa8"
+  },
+  {
+    "model": "F2_distribution__XGB",
+    "best_params": {
+      "model__subsample": 0.75,
+      "model__reg_lambda": 5,
+      "model__reg_alpha": 0.1,
+      "model__n_estimators": 100,
+      "model__min_child_weight": 3,
+      "model__max_depth": 3,
+      "model__learning_rate": 0.03,
+      "model__colsample_bytree": 0.75
+    },
+    "inner_auc": 0.735092610567043,
+    "model_sha256": "36dcdac920610fcaa684a0054307ce0fb99d3b38a632a91c5401a55e4b2ad85b"
+  },
+  {
+    "model": "F3_log__LR",
+    "best_params": {
+      "model__C": 0.1
+    },
+    "inner_auc": 0.7612759306240753,
+    "model_sha256": "db5e1ff4044778dd4da4f689911e50620c81c725da67aad347c2c0e62969ffc7"
+  },
+  {
+    "model": "F3_log__EN",
+    "best_params": {
+      "model__C": 0.1,
+      "model__l1_ratio": 0.5
+    },
+    "inner_auc": 0.7612207056744473,
+    "model_sha256": "627adc555cd955d9d13da5cca66318baf21bf085b7bb3207e7fc0779ed16be80"
+  },
+  {
+    "model": "F3_log__XGB",
+    "best_params": {
+      "model__subsample": 1.0,
+      "model__reg_lambda": 5,
+      "model__reg_alpha": 0.1,
+      "model__n_estimators": 100,
+      "model__min_child_weight": 3,
+      "model__max_depth": 2,
+      "model__learning_rate": 0.03,
+      "model__colsample_bytree": 1.0
+    },
+    "inner_auc": 0.7402189083533594,
+    "model_sha256": "2c287378e1eb5383fa2b318d2665de6cb6984efe7e304e7ff835558c979b8ae4"
+  },
+  {
+    "model": "F3_rcs__LR",
+    "best_params": {
+      "model__C": 0.01
+    },
+    "inner_auc": 0.7609412339596624,
+    "model_sha256": "057d4475d83da55fbcfe1549b064eb5e7464a4f18291d4cd29f366ea55ae7961"
+  },
+  {
+    "model": "F3_rcs__EN",
+    "best_params": {
+      "model__C": 0.01,
+      "model__l1_ratio": 0.1
+    },
+    "inner_auc": 0.7607412527026756,
+    "model_sha256": "19df0a5acc736a79981e193a1d6e56b64b0bfb22e18c20cc8a665f87ee7746fd"
+  },
+  {
+    "model": "F3_rcs__XGB",
+    "best_params": {
+      "model__subsample": 1.0,
+      "model__reg_lambda": 5,
+      "model__reg_alpha": 0.1,
+      "model__n_estimators": 100,
+      "model__min_child_weight": 3,
+      "model__max_depth": 2,
+      "model__learning_rate": 0.03,
+      "model__colsample_bytree": 1.0
+    },
+    "inner_auc": 0.7403598993232433,
+    "model_sha256": "496cfb5e723518c736fe384f9f219f97e2d730f1cb7b78d8bf2409ff52f6a319"
+  },
+  {
+    "model": "F_sex_interaction__LR",
+    "best_params": {
+      "model__C": 0.1
+    },
+    "inner_auc": 0.759265240412614,
+    "model_sha256": "a866dd79b051f65030fa21bae0953bc0c216458a8cfa3476e4e367570dd8cf66"
+  },
+  {
+    "model": "F_sex_interaction__EN",
+    "best_params": {
+      "model__C": 0.1,
+      "model__l1_ratio": 0.5
+    },
+    "inner_auc": 0.7603153511972098,
+    "model_sha256": "f60cd0be91587e12609527192b57336667876ed50b7688c7afb6487af1dd93fc"
+  },
+  {
+    "model": "F_sex_interaction__XGB",
+    "best_params": {
+      "model__subsample": 1.0,
+      "model__reg_lambda": 5,
+      "model__reg_alpha": 0.1,
+      "model__n_estimators": 100,
+      "model__min_child_weight": 3,
+      "model__max_depth": 2,
+      "model__learning_rate": 0.03,
+      "model__colsample_bytree": 1.0
+    },
+    "inner_auc": 0.7442210437180783,
+    "model_sha256": "f7e7b84b508df687e0808805dbaff5995d40b605f19ba46da0efaa537a4b2ec9"
+  },
+  {
+    "model": "F_bmi_interaction__LR",
+    "best_params": {
+      "model__C": 1
+    },
+    "inner_auc": 0.7627126160560684,
+    "model_sha256": "03aff80f4c42c3b391fa45a6209eecfd95a893bcfbaed49482cf04279888f6d0"
+  },
+  {
+    "model": "F_bmi_interaction__EN",
+    "best_params": {
+      "model__C": 1,
+      "model__l1_ratio": 0.1
+    },
+    "inner_auc": 0.7624046951248085,
+    "model_sha256": "461021006688f7afc5b6e9af13342cee124145b59c6cf0700c058654c81d9998"
+  },
+  {
+    "model": "F_bmi_interaction__XGB",
+    "best_params": {
+      "model__subsample": 1.0,
+      "model__reg_lambda": 5,
+      "model__reg_alpha": 0.1,
+      "model__n_estimators": 100,
+      "model__min_child_weight": 3,
+      "model__max_depth": 2,
+      "model__learning_rate": 0.03,
+      "model__colsample_bytree": 1.0
+    },
+    "inner_auc": 0.7403327052192599,
+    "model_sha256": "cd5ffb78eaafe518610f763103c195826959fe6e46aca91e644b144bf1896310"
+  }
+]

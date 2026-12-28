@@ -1,0 +1,24 @@
+{
+  "no_participant_overlap": true,
+  "oof_matches_training_ids": true,
+  "test_matches_ids": true,
+  "oof_folds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "n_models": 30,
+  "no_convergence_warnings": true,
+  "train_label_matches_components": true,
+  "train_no_lab_positive_missed": true,
+  "train_age_ok": true,
+  "train_unique_ids": true,
+  "test_label_matches_components": true,
+  "test_no_lab_positive_missed": true,
+  "test_age_ok": true,
+  "test_unique_ids": true,
+  "oof_probabilities_finite_in_0_1": true,
+  "test_probabilities_finite_in_0_1": true
+}

@@ -1,0 +1,4 @@
+{
+  "selected_model": "F1c__EN",
+  "criterion": "max pooled nested OOF AUC; selection estimate optimistic across candidates"
+}

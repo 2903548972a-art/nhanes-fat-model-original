@@ -1,0 +1,9 @@
+{
+  "n": 562,
+  "positive": 316,
+  "negative": 246,
+  "questionnaire_rule": "Only explicit yes is positive; archived operational rule, not adjudicated diagnosis",
+  "pregnancy_rule": "Exclude RIDEXPRG=1; no UCPREG supplied",
+  "diastolic_zero": "Valid zero preserved",
+  "fasting": "8<=hours+minutes/60<=24"
+}
